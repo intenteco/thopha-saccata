@@ -1,0 +1,26 @@
+@prefix bio: <https://ecopunk.org/ontology/biosphere#> .
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix twin: <https://ecopunk.org/ontology/twin#> .
+
+<https://ecopunk.org/entity/taxa/thopha-saccata> a bio:HexapodInsect ;
+    dct:title "Double Drummer Cicada" ;
+    bio:binomial "Thopha saccata" ;
+    bio:vernacular "Double drummer cicada" ;
+    bio:order "Hemiptera" ;
+    bio:family "Cicadidae" ;
+    bio:metamorphosis "hemimetabolous" ;
+    bio:bodyLengthM 0.04500 ;
+    bio:wingspanM 0.13000 ;
+    bio:adultMassKg 0.00500000 ;
+    bio:rangeNote "east-coast public range. Coarse public centroid only, not a residential coordinate." ;
+    bio:pivot "base_centered_ground_contact" ;
+    twin:hasFamilyManifest <https://ecopunk.org/entity/taxa/thopha-saccata#twin-family> .
+
+<https://ecopunk.org/entity/taxa/thopha-saccata#twin-family> a twin:TwinFamilyManifest ;
+    twin:stage <https://ecopunk.org/entity/taxa/thopha-saccata#stage-egg> , <https://ecopunk.org/entity/taxa/thopha-saccata#stage-larva-nymph> , <https://ecopunk.org/entity/taxa/thopha-saccata#stage-pupa> , <https://ecopunk.org/entity/taxa/thopha-saccata#stage-adult> ;
+    twin:note "Cicadas do not form a holometabolous pupa; stage 2 is the last nymph before the adult moult." .
+
+<https://ecopunk.org/entity/taxa/thopha-saccata#stage-egg> a twin:LifeStage ; twin:stageName "Egg" ; twin:stageIndex 0 .
+<https://ecopunk.org/entity/taxa/thopha-saccata#stage-larva-nymph> a twin:LifeStage ; twin:stageName "Larva-Nymph" ; twin:stageIndex 1 .
+<https://ecopunk.org/entity/taxa/thopha-saccata#stage-pupa> a twin:LifeStage ; twin:stageName "Pupa" ; twin:stageIndex 2 .
+<https://ecopunk.org/entity/taxa/thopha-saccata#stage-adult> a twin:LifeStage ; twin:stageName "Adult" ; twin:stageIndex 3 .

@@ -1,0 +1,7 @@
+@prefix bio: <https://ecopunk.org/ontology/biosphere#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+
+<https://ecopunk.org/entity/taxa/thopha-saccata> a bio:HexapodInsect ;
+    rdfs:label "Double Drummer Cicada" ;
+    bio:primaryGeometry "dist/thopha-saccata-pbr.10d" ;
+    bio:actuation "source/actuation.vibe" .
